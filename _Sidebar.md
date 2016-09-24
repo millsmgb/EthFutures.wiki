@@ -1,1 +1,1 @@
-[Solidity Notes](EthFutures/notes/solidityNotes.md)
+[Solidity Notes](https://github.com/millsmgb/EthFutures/blob/master/notes/solidityNotes.md)
