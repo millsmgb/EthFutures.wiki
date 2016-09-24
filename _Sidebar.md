@@ -1,1 +1,1 @@
-[Solidity Notes]{EthFutures/notes/solidityNotes.md}
+[Solidity Notes](EthFutures/notes/solidityNotes.md)
